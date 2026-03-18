@@ -1,0 +1,99 @@
+@media(max-width:425px){
+   body{
+    
+    color: purple;
+}
+header{
+    
+    background-color: plum;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    gap: 50px;
+    
+}
+header h3{
+    font-size: 30px;
+    color: purple;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+header a{
+    text-decoration: none;
+    font-size: 30px;
+    margin-left: 85px;
+    top: 30px;
+    left: 80px;
+    position: relative;
+    color: purple;
+    &:hover{
+        color: white;
+    }
+}
+.card{
+    width: 350px;
+    flex-shrink: 0;
+    position: relative;
+    left: 140px;
+}
+
+
+
+#move{
+    position: relative;
+    bottom: 500px;
+}
+
+.move{
+    animation: move 3s infinite;
+    width: 200px;
+    height: 200px;
+}
+@keyframes move{
+    0%{transform: translateX(0);}
+    50%{transform: translateX(70px);}
+    100%{transform: translateX(0);}
+}
+.move1{
+    animation: move 3s infinite;
+    width: 200px;
+    height: 200px;
+}
+@keyframes move{
+    0%{transform: translateX(0);}
+    50%{transform: translateX(-70px);}
+    100%{transform: translateX(0);}
+}
+
+.hr2{
+    height: 5px;
+    background-color: purple;
+    position: relative;
+    margin-top: -200px;
+}
+
+footer{
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    gap: 90px;
+    margin-top: -50px;
+    
+}
+
+#a1{
+    display: grid;
+    text-align: center;
+    justify-content: center;
+    font-size: 13px;
+    
+}
+footer a{
+    text-decoration: none;
+
+}
+}

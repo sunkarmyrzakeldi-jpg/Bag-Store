@@ -1,0 +1,313 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+   
+   
+    color: purple;
+}
+header{
+    display: flex;
+    background-color: plum;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    gap: 50px;
+    
+}
+header h3{
+    font-size: 30px;
+    color: purple;
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+header a{
+    text-decoration: none;
+    font-size: 30px;
+    margin-left: 85px;
+    top: 30px;
+    left: 80px;
+    position: relative;
+    color: purple;
+    &:hover{
+        color: white;
+    }
+}
+span{
+    font-size: 30px;
+    position: relative;
+    left: 300px;
+    top: 30px;
+    cursor: pointer;
+}
+.products{
+    display: flex; 
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 200px;
+}
+.card{
+    border: 2px dotted purple;
+    border-radius: 10px;
+    height: 400px;
+    width: 300px;
+}
+.card img{
+    width: 200px;
+    height: 200px;
+    margin-top: 20px;
+    object-fit: cover;
+   
+}
+.card p{
+    font-size: 20px;
+    color: purple;
+    position: relative;
+    top: 20px;
+}
+.card h6{
+    font-size: 20px;
+    color: purple;
+    position: relative;
+    top: 35px;
+}
+.card a{
+    font-size: 30px;
+    color: purple;
+    position: relative;
+    top: 55px;
+    text-decoration: none;
+    border: 1px solid purple;
+    border-radius: 20px;
+    padding: 7px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    &:hover{
+        background-color: plum;
+        color: white;
+    }
+}
+hr{
+    position: relative;
+    top: 50px;
+    height: 5px;
+    background-color: purple;
+}
+
+.article{
+    width: 500px;
+    height: 550px;
+    text-align: end;
+    justify-content: end;
+    border: 2px dotted;
+    border-radius: 10px;
+    margin-left: 280px;
+    position: relative;
+    bottom: 600px;
+    text-align: end;
+    margin-top: 400px;
+    justify-content: end;
+   
+}
+.article h3{
+    font-size: 30px;
+    color: purple;
+    margin-right: 150px;
+    margin-top: 50px;
+}
+.article p{
+    font-size: 20px;
+    color: purple;
+}
+.article input{
+    
+    margin-right: 50px;
+    color: purple;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 30px;
+    width: 400px;
+    &:hover{
+        color: white;
+        background-color: plum;
+        border: 2px solid white;
+    }
+}
+aside {
+text-align: end;
+justify-content: center;
+position: relative;
+right: 270px;
+top: 200px;
+
+}
+aside h5{
+    color: purple;
+    font-size: 30px;
+    position: relative;
+    right: 100px;
+    bottom: 100px;
+}
+aside p{
+    position: relative;
+    left: 600px;
+    margin-top: -100px;
+    font-size: 20px;
+}
+article h3{
+    position: relative;
+
+    top: 20px;
+}
+article p{
+    position: relative;
+    top: 50px;
+    text-align: center;
+    justify-content: center;
+}
+article input{
+    position: relative;
+    top: 120px;
+    width: 220px;
+    height: 30px;
+    border: 2px solid purple;
+    border-radius: 10px;
+    font-size: 25px;
+    color: purple;
+   
+}
+
+nav{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    position: relative;
+    top: 300px;
+    gap: 100px;
+    left: 50px;
+}
+
+article img{
+    width: 270px;
+    height: 350px;
+    border: 2px dotted purple;
+    border-radius: 10px;
+    top: 400px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    
+}
+
+.move2{
+    display: flex;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    top: -200px;
+    gap: 30px;
+    left: 70px;
+}
+section h2{
+    font-size: 50px;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    color: purple;
+    
+}
+.image{
+    display: flex;
+    width: 250px;
+    height: 250px;
+    margin-left: 60%;
+    gap: 50px;
+    margin-top: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
+.button{
+    font-size: 40px;
+    width: 400px;
+    padding: 2px;
+    color: purple;
+    border: 2px solid purple;
+    border-radius: 10px;
+    position: relative;
+    top: 450px;
+    right: 100px;
+    transition: all 1.5s ease;
+    cursor: pointer;
+    &:hover{
+        background-color: plum;
+        color: gray;
+    }
+}
+#move{
+    position: relative;
+    bottom: 500px;
+}
+.move{
+    animation: move 3s infinite;
+}
+@keyframes move{
+    0%{transform: translateX(0);}
+    50%{transform: translateX(70px);}
+    100%{transform: translateX(0);}
+}
+.move1{
+    animation: move 3s infinite;
+}
+@keyframes move{
+    0%{transform: translateX(0);}
+    50%{transform: translateX(-70px);}
+    100%{transform: translateX(0);}
+}
+
+.hr2{
+    height: 5px;
+    background-color: purple;
+    position: relative;
+    margin-top: -200px;
+}
+footer{
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 23px;
+    position: relative;
+    top: 100px;
+}
+
+footer{
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    gap: 300px;
+    margin-top: -50px;
+    
+}
+hr{
+    margin-top: 100px;
+}
+#a1{
+    display: grid;
+    text-align: center;
+    justify-content: center;
+    font-size: 17px;
+    
+}
+footer a{
+    text-decoration: none;
+
+}
+
+

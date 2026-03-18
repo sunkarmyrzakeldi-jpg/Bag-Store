@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    background-color: pink;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+header h3{
+    font-size: 50px;
+    position: relative;
+    left: 100px;
+    top: -30px;
+    color: palevioletred;
+}
+
+header a{
+    text-decoration: none;
+    position: relative;
+    left: -30px;
+    font-size: 32px;
+    margin-top: 30px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin-left: 150px;
+    color: palevioletred;
+    border: 2px solid palevioletred;
+    height: 40px;
+    padding: 5px;
+    border-radius: 10px;
+
+    &:hover{
+        background-color: gainsboro;
+        color: gray;
+        border: 1px solid gray;
+        height: 40px;
+        padding: 5px;
+        border-radius: 10px;
+    }
+}
+nav{
+    display: flex;
+    left: 160px;
+    position: relative;
+}
+aside h1{
+    color: palevioletred;
+    font-size: 60px;
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    top: 100px;
+    left: -150px;
+   margin-left: 300px;
+}
+aside p{
+    margin-top: 100px;
+    font-size: 30px;
+    border: 1px solid white;
+    width: 150vh;
+    margin-left: 100px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    color: palevioletred;
+    position: relative;
+    left: 100px;
+    top: 100px;
+}
+aside img{
+    width: 300px;
+    height: 350px;
+    margin: 0 20px;
+    text-align: center;
+    position: relative;
+    left: 250px;
+    margin-top: 150px;
+    justify-content: center;
+    border: 1px solid purple;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.jump{
+    animation: bounce 2s infinite;
+}
+@keyframes bounce{
+    0%{transform: translateY(5px);}
+    50%{transform: translateY(40px);}
+    100%{transform: translateY(5px);}
+}
+.jump1{
+    animation: bounce 2s linear infinite, jump1 3s ease-in infinite;
+}
+
+hr{
+    margin-top: 100px;
+}
+
+article{
+    display: flex;
+}
+.box{
+    background-color: rgba(245, 222, 179, 0.233);
+    border: 1px solid rgba(255, 255, 255, 0.432);
+    border-radius: 10px;
+    width: 600px;
+    height: 650px;
+    margin-left: 250px;
+    margin-top: 100px;
+    
+}
+section h1{
+  color: palevioletred;
+  text-align: center;
+  justify-content: center;
+}
+
+table{
+    font-size: 23px;
+    color: palevioletred;
+    text-align: center;
+    justify-content: center;
+    padding-left: 50px;
+}
+th, td{
+    padding: 13px;
+    border-bottom: 1px solid black;
+    border-left: none;
+    border-right: none;
+}
+.td{
+    padding: 13px;
+    border-bottom: 1px solid black;
+    border-left: none;
+    border-right: none;
+   } 
+
+
+footer{
+    color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 23px;
+    position: relative;
+    top: 50px;
+}
+footer a{
+    text-decoration: none;
+}
+footer{
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    gap: 300px;
+    margin-top: -50px;
+}
+hr{
+    margin-top: 100px;
+}
+#a1{
+    display: grid;
+    text-align: center;
+    justify-content: center;
+    font-size: 17px;
+}
+footer a{
+    text-decoration: none;
+}
